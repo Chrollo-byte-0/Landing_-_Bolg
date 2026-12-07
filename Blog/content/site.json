@@ -93,6 +93,15 @@
       "categoryId": "dia",
       "excerpt": "No alcanze coletos para el estreno",
       "content": "<p>No alcanze coletos para el estreno</p>"
+    },
+    {
+      "slug": "dia",
+      "title": "Actualizacion",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "categoryId": "noticias",
+      "excerpt": "papoiii",
+      "content": "<p>si alcanzamos boletos plebada</p>"
     }
   ]
 }
